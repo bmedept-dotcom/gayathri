@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dr. B. Gayathri - Assistant Professor, Biomedical Engineering, UCEOU">
+    <title>Dr. B. Gayathri | Assistant Professor</title>
+    <style>
+        /* ==================================================
+           MODERN ACADEMIC PORTFOLIO STYLES
+           ================================================== */
+        
+        :root {
+            --primary-color: #0a192f;
+            --secondary-color: #64ffda;
+            --accent-color: #8892b0;
+            --text-dark: #ccd6f6;
+            --text-light: #a8b2d1;
+            --bg-light: #f8f9fa;
+            --card-bg: rgba(255, 255, 255, 0.85);
+            --card-border: rgba(100, 255, 218, 0.2);
+            --card-shadow: 0 10px 30px -15px rgba(2, 12, 27, 0.7);
+            --transition: all 0.25s cubic-bezier(0.645, 0.045, 0.355, 1);
+            --glass-bg: rgba(10, 25, 47, 0.85);
+            --glass-border: rgba(100, 255, 218, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            overflow-x: hidden;
+            background: linear-gradient(135deg, #0a192f 0%, #020c1b 100%);
+            min-height: 100vh;
+            background-attachment: fixed;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--glass-border);
+            box-shadow: var(--card-shadow);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            letter-spacing: -0.5px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            font-size: 0.95rem;
+            padding: 0.5rem 0;
+            position: relative;
+            transition: var(--transition);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--secondary-color);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--secondary-color);
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        .hamburger {
+            display: block;
+            width: 25px;
+            height: 3px;
+            background: var(--primary-color);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .hamburger::before,
+        .hamburger::after {
+            content: '';
+            position: absolute;
+            width: 25px;
+            height: 3px;
+            background: var(--primary-color);
+            transition: var(--transition);
+        }
+
+        .hamburger::before {
+            top: -8px;
+        }
+
+        .hamburger::after {
+            top: 8px;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 80px;
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, #0a192f 0%, #020c1b 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 10% 20%, rgba(100, 255, 218, 0.05) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(136, 146, 176, 0.05) 0%, transparent 20%);
+            pointer-events: none;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 300px;
+            gap: 3rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            color: var(--text-dark);
+        }
+
+        .hero-content .subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--secondary-color);
+            font-weight: 600;
+        }
+
+        .hero-content .institution {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            color: var(--accent-color);
+        }
+
+        .hero-image {
+            position: relative;
+            width: 100%;
+            max-width: 280px;
+            margin: 0 auto;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-image::before {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            width: 100%;
+            height: 100%;
+            border: 2px solid var(--secondary-color);
+            border-radius: 10px;
+            z-index: 0;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+        }
+
+        .contact-item a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+            color: var(--secondary-color);
+            font-weight: 700;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--secondary-color);
+        }
+
+        /* Card Components */
+        .card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            transition: var(--transition);
+            box-shadow: var(--card-shadow);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+            border-color: rgba(100, 255, 218, 0.3);
+        }
+
+        .card h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        /* Objective Section */
+        .objective-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--accent-color);
+            font-style: italic;
+            border-left: 4px solid var(--secondary-color);
+            padding-left: 2rem;
+        }
+
+        /* Experience Section */
+        .timeline-item {
+            position: relative;
+            padding-left: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            background: var(--secondary-color);
+            border-radius: 50%;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            left: 5px;
+            top: 17px;
+            width: 2px;
+            height: calc(100% + 1rem);
+            background: var(--accent-color);
+            opacity: 0.3;
+        }
+
+        .timeline-item:last-child::after {
+            display: none;
+        }
+
+        .timeline-date {
+            font-size: 0.9rem;
+            color: var(--accent-color);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-content h4 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-content ul {
+            margin-top: 1rem;
+            padding-left: 1.5rem;
+        }
+
+        .timeline-content li {
+            margin-bottom: 0.5rem;
+            color: var(--accent-color);
+        }
+
+        /* Research Interests */
+        .research-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .research-card {
+            background: linear-gradient(135deg, var(--glass-bg) 0%, rgba(10, 25, 47, 0.7) 100%);
+            color: var(--text-dark);
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .research-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+            border-color: rgba(100, 255, 218, 0.3);
+        }
+
+        .research-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--secondary-color);
+        }
+
+        .research-card h4 {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Education Table */
+        .education-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--glass-bg);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--card-shadow);
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .education-table th {
+            background: var(--primary-color);
+            color: white;
+            padding: 1rem;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        .education-table td {
+            padding: 1rem;
+            border-bottom: 1px solid rgba(100, 255, 218, 0.1);
+            color: var(--text-dark);
+        }
+
+        .education-table tr:hover {
+            background: rgba(100, 255, 218, 0.05);
+        }
+
+        /* Publications */
+        .publication-item {
+            background: var(--glass-bg);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid var(--secondary-color);
+            transition: var(--transition);
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .publication-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .publication-title {
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .publication-details {
+            font-size: 0.9rem;
+            color: var(--accent-color);
+            font-style: italic;
+        }
+
+        /* Lists */
+        .list-unstyled {
+            list-style: none;
+            padding: 0;
+        }
+
+        .list-unstyled li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid rgba(100, 255, 218, 0.1);
+            color: var(--text-dark);
+            transition: background 0.3s ease;
+        }
+
+        .list-unstyled li:hover {
+            background: rgba(100, 255, 218, 0.05);
+        }
+
+        .list-unstyled li:last-child {
+            border-bottom: none;
+        }
+
+        .list-unstyled li::before {
+            content: '▹';
+            color: var(--secondary-color);
+            margin-right: 1rem;
+            font-weight: bold;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: linear-gradient(135deg, #0a192f 0%, #020c1b 100%);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+            margin-top: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 90% 10%, rgba(100, 255, 218, 0.05) 0%, transparent 20%),
+                radial-gradient(circle at 10% 90%, rgba(136, 146, 176, 0.05) 0%, transparent 20%);
+            pointer-events: none;
+        }
+
+        .contact-section .section-title {
+            color: var(--secondary-color);
+        }
+
+        .contact-section .section-title::after {
+            background: var(--secondary-color);
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-card {
+            background: var(--glass-bg);
+            padding: 2rem;
+            border-radius: 10px;
+            transition: var(--transition);
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+            border-color: rgba(100, 255, 218, 0.3);
+        }
+
+        .contact-card h4 {
+            color: var(--secondary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .mobile-menu-toggle {
+                display: block;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 70px);
+                background: var(--glass-bg);
+                flex-direction: column;
+                padding: 2rem;
+                transition: var(--transition);
+                border-top: 1px solid var(--glass-border);
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-image {
+                max-width: 200px;
+                margin: 2rem auto 0;
+            }
+
+            .contact-info {
+                justify-content: center;
+            }
+
+            .education-table {
+                font-size: 0.85rem;
+            }
+
+            .education-table th,
+            .education-table td {
+                padding: 0.75rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            nav {
+                display: none;
+            }
+
+            .hero {
+                background: none;
+                color: black;
+            }
+
+            .hero-image::before {
+                display: none;
+            }
+
+            .card {
+                break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #ddd;
+                background: white;
+            }
+
+            section {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.6s ease forwards;
+        }
+
+        /* Loading Animation */
+        .loading-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--glass-bg);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .loading-overlay.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 3px solid rgba(136, 146, 176, 0.2);
+            border-top-color: var(--secondary-color);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loading">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">Dr. B. Gayathri</div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile menu">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#objective" class="nav-link">Objective</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#research" class="nav-link">Research</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#publications" class="nav-link">Publications</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#memberships" class="nav-link">Memberships</a></li>
+                <li><a href="#admin-responsibilities" class="nav-link">Admin Roles</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>B. GAYATHRI</h1>
+                <p class="subtitle">Assistant Professor (Contract)</p>
+                <p class="institution">
+                    Department of Biomedical Engineering<br>
+                    University College of Engineering (A), Osmania University<br>
+                    Hyderabad, Telangana, India
+                </p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555zM0 4.697v7.104l5.803-3.558L0 4.697zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757zm3.436-.586L16 11.801V4.697l-5.803 3.546z"/>
+                        </svg>
+                        <a href="mailto:gayathri.b@uceou.edu">gayathri.b@uceou.edu</a>
+                    </div>
+                    <div class="contact-item">
+                        <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z"/>
+                        </svg>
+                        <span>8331997291</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zM4.5 7.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-.5.5h-5a.5.5 0 0 1-.5-.5v-3z"/>
+                        </svg>
+                        <span>Member, IEEE</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Replace 'Gayathri.jpg' with your actual image path -->
+                <img src="Gayathri.jpg" alt="Dr. B. Gayathri" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjgwIiBoZWlnaHQ9IjI4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZjhmOWZhIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzZjNzU3ZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPkRyLiBHLiBHYXlhdGhyaTwvdGV4dD48L3N2Zz4='; this.alt='Dr. B. Gayathri - Photo Unavailable'">
+            </div>
+        </div>
+    </section>
+
+    <!-- Objective Section -->
+    <section id="objective">
+        <h2 class="section-title">Objective</h2>
+        <div class="card">
+            <p class="objective-content">
+                Dedicated educator and researcher in Biomedical Engineering with over 17 years of teaching experience, strong expertise in Embedded Systems, and active research in artificial intelligence and medical image analysis. Committed to advancing healthcare through innovative teaching, impactful research, and meaningful student mentorship.
+            </p>
+        </div>
+    </section>
+
+    <!-- Professional Experience Section -->
+    <section id="experience">
+        <h2 class="section-title">Professional Experience</h2>
+        <div class="card">
+            <div class="timeline-item">
+                <p class="timeline-date">July 2008 – Present</p>
+                <div class="timeline-content">
+                    <h4>Assistant Professor (Contract), Department of Biomedical Engineering</h4>
+                    <p>University College of Engineering (A), Osmania University</p>
+                    <ul>
+                        <li>Teach UG and PG courses, including Programming for Problem Solving, Digital Electronics, Microprocessors and Microcontrollers, Embedded Medical Product Design, Biological Control Systems</li>
+                        <li>Guide undergraduate and postgraduate projects; mentor students for technical competitions</li>
+                        <li>Coordinator for NBA, IQAC, and Liaison Officer roles for OMC and DDH&RC</li>
+                        <li>Engage in departmental development, accreditation, and quality initiatives</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Interests Section -->
+    <section id="research">
+        <h2 class="section-title">Research Interests</h2>
+        <div class="research-grid">
+            <div class="research-card">
+                <div class="research-icon">🤖</div>
+                <h4>Artificial Intelligence in Healthcare</h4>
+                <p>Exploring AI-driven solutions for medical diagnosis and treatment optimization</p>
+            </div>
+            <div class="research-card">
+                <div class="research-icon">🩺</div>
+                <h4>Biomedical Image Analysis</h4>
+                <p>Advanced computational methods for medical imaging and pattern recognition</p>
+            </div>
+            <div class="research-card">
+                <div class="research-icon">🧬</div>
+                <h4>Machine Learning for Disease Diagnosis</h4>
+                <p>Developing predictive models for early detection of medical conditions</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h2 class="section-title">Education</h2>
+        <div class="card">
+            <table class="education-table">
+                <thead>
+                    <tr>
+                        <th>Degree</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                        <th>Specialization</th>
+                        <th>Class/Division</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ph.D. (Registered)</td>
+                        <td>Osmania University</td>
+                        <td>2023</td>
+                        <td>Biomedical Engineering</td>
+                        <td>Registered</td>
+                    </tr>
+                    <tr>
+                        <td>M.Tech</td>
+                        <td>Bharat Institute of Technology, JNTU</td>
+                        <td>2012</td>
+                        <td>Embedded Systems</td>
+                        <td>First Class with Distinction</td>
+                    </tr>
+                    <tr>
+                        <td>B.Tech</td>
+                        <td>Bhoj Reddy College of Engineering and Technology, JNTU</td>
+                        <td>2007</td>
+                        <td>Electronics & Instrumentation Engineering</td>
+                        <td>First Class</td>
+                    </tr>
+                    <tr>
+                        <td>Intermediate</td>
+                        <td>Chaitanya Junior College, A.P. Board</td>
+                        <td>2003</td>
+                        <td>Science (English Medium)</td>
+                        <td>First Division (897/1000)</td>
+                    </tr>
+                    <tr>
+                        <td>SSC</td>
+                        <td>St. Martin's School, Board of Secondary Education, AP</td>
+                        <td>2001</td>
+                        <td>-</td>
+                        <td>First Division (536/600)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications">
+        <h2 class="section-title">Publications</h2>
+        <div class="card">
+            <div class="publication-item">
+                <p class="publication-title">"Review of EEG and Speech Processing Techniques for Glottal Activity Detection"</p>
+                <p class="publication-details">Gayathri, B., & Malini Mudigonda. Grenze International Journal of Engineering & Technology (GIJET) 9(1), 2023</p>
+            </div>
+            <div class="publication-item">
+                <p class="publication-title">"Cancer Detection Using Artificial Intelligence: A Paradigm in Early Diagnosis"</p>
+                <p class="publication-details">Bulusu, Gayathri, KE Ch Vidyasagar, Malini Mudigonda, Manob Jyoti Saikia. Archives of Computational Methods in Engineering (2025): 1-39</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Workshops Section -->
+    <section id="certifications">
+        <h2 class="section-title">Certifications & Workshops</h2>
+        <div class="card">
+            <ul class="list-unstyled">
+                <li>Paper presented: "Organ-Specific Cancer Diagnosis: A Machine Learning-Based GUI Approach", ICBEST 2025, Dept. of BME, NIT Raipur, April 2025</li>
+                <li>National Workshop: NAAC Accreditation and Outcome-Based Education through AI powered Digital Learning, IQAC, Osmania University, Mar 2025</li>
+                <li>FDP (AICTE-ATAL): Additive Manufacturing-based Surface Modification Techniques for Innovative Medical Solutions, Jan 2025</li>
+                <li>NPTEL Workshop: Forecasting Using Machine Learning Tools, IIT Madras, Jan 2025</li>
+                <li>One-Week FDP: Machine Learning for Signal and Image Processing, EICT Academy, IIT Guwahati, Dec 2023</li>
+                <li>FDP: Emerging Trends in Biomedical Engineering Research for Healthcare 4.0, SSN College of Engineering & IEEE SPS Madras, Mar 2023</li>
+                <li>Paper presentation: "Review of EEG and Speech Processing Techniques for Glottal Activity Detection", CEMC 2022, Mumbai, Oct 2022</li>
+                <li>40-Hour Program: Medical Image Processing, IIT Roorkee, MNIT Jaipur, NIT Patna, IIITDM Jabalpur, NIT Warangal, Aug-Sep 2022</li>
+                <li>NPTEL-AICTE FDP: Digital Image Processing, IIT Madras, Jul-Oct 2023 (Score: 72/100); Duration: 12 weeks</li>
+                <li>Attended Faculty Development Programs and workshops on "Recent Trends in Biomedical Signal Processing", "Applications of AI in Healthcare", and "Machine Learning Tools for Biomedical Data Analysis". Presented papers at national & international conferences</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Professional Memberships Section -->
+    <section id="memberships">
+        <h2 class="section-title">Professional Memberships</h2>
+        <div class="card">
+            <ul class="list-unstyled">
+                <li>Member, IEEE</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Administrative Responsibilities Section -->
+    <section id="admin-responsibilities">
+        <h2 class="section-title">Administrative Responsibilities</h2>
+        <div class="card">
+            <ul class="list-unstyled">
+                <li><strong>NBA Department Coordinator:</strong> Led preparation of Self Assessment Report and managed departmental accreditation records</li>
+                <li><strong>IQAC Coordinator, Biomedical Engineering:</strong> Oversaw quality and continuous improvement processes</li>
+                <li><strong>Liaison Officer (OMC and DDH&RC):</strong> Coordinated communication and documentation between department and university bodies</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2 class="section-title">Contact Information</h2>
+        <div class="contact-grid">
+            <div class="contact-card">
+                <h4>Department</h4>
+                <p>Department of Biomedical Engineering</p>
+                <p>University College of Engineering (A)</p>
+                <p>Osmania University</p>
+                <p>Hyderabad, Telangana, India</p>
+            </div>
+            <div class="contact-card">
+                <h4>Email</h4>
+                <p><a href="mailto:gayathri.b@uceou.edu">gayathri.b@uceou.edu</a></p>
+            </div>
+            <div class="contact-card">
+                <h4>Phone</h4>
+                <p>8331997291</p>
+            </div>
+            <div class="contact-card">
+                <h4>Professional</h4>
+                <p>Member, IEEE</p>
+                <p>Assistant Professor (Contract)</p>
+            </div>
+        </div>
+        <p style="margin-top: 2rem; font-size: 0.9rem; opacity: 0.8;">
+            © 2025 Dr. B. Gayathri. All rights reserved.
+        </p>
+    </section>
+
+    <script>
+        // ==================================================
+        // MODERN ACADEMIC PORTFOLIO SCRIPT
+        // ==================================================
+
+        // DOM Elements
+        const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+        const navMenu = document.getElementById('navMenu');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const sections = document.querySelectorAll('section');
+        const loadingOverlay = document.getElementById('loading');
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            // Hide loading overlay
+            setTimeout(() => {
+                loadingOverlay.classList.add('hidden');
+            }, 500);
+
+            // Intersection Observer for section animations
+            const sectionObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            });
+
+            sections.forEach(section => {
+                sectionObserver.observe(section);
+            });
+
+            // Active navigation highlighting
+            const navObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const id = entry.target.id;
+                        navLinks.forEach(link => {
+                            link.classList.remove('active');
+                            if (link.getAttribute('href') === `#${id}`) {
+                                link.classList.add('active');
+                            }
+                        });
+                    }
+                });
+            }, {
+                threshold: 0.5
+            });
+
+            // Observe all sections
+            sections.forEach(section => {
+                if (section.id) {
+                    navObserver.observe(section);
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        mobileMenuToggle.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+            this.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileMenuToggle.classList.remove('active');
+            });
+        });
+
+        // Smooth scroll for navigation links
+        navLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+                
+                if (targetSection) {
+                    const navHeight = document.getElementById('navbar').offsetHeight;
+                    const targetPosition = targetSection.offsetTop - navHeight;
+                    
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Navbar scroll effect
+        let lastScroll = 0;
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > lastScroll && currentScroll > 100) {
+                navbar.style.transform = 'translateY(-100%)';
+            } else {
+                navbar.style.transform = 'translateY(0)';
+            }
+            
+            lastScroll = currentScroll;
+        });
+
+        // Add ripple effect to cards
+        document.querySelectorAll('.card, .research-card, .contact-card').forEach(card => {
+            card.addEventListener('click', function(e) {
+                const ripple = document.createElement('span');
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = e.clientX - rect.left - size / 2;
+                const y = e.clientY - rect.top - size / 2;
+                
+                ripple.style.width = ripple.style.height = size + 'px';
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                ripple.classList.add('ripple');
+                
+                this.appendChild(ripple);
+                
+                setTimeout(() => {
+                    ripple.remove();
+                }, 600);
+            });
+        });
+
+        // Add ripple styles dynamically
+        const rippleStyles = document.createElement('style');
+        rippleStyles.textContent = `
+            .ripple {
+                position: absolute;
+                border-radius: 50%;
+                background: rgba(100, 255, 218, 0.3);
+                transform: scale(0);
+                animation: ripple-animation 0.6s linear;
+                pointer-events: none;
+            }
+            
+            @keyframes ripple-animation {
+                to {
+                    transform: scale(4);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(rippleStyles);
+
+        // Print button functionality (optional)
+        function addPrintButton() {
+            const printBtn = document.createElement('button');
+            printBtn.textContent = 'Print CV';
+            printBtn.className = 'print-btn';
+            printBtn.style.cssText = `
+                position: fixed;
+                bottom: 2rem;
+                right: 2rem;
+                background: var(--primary-color);
+                color: white;
+                border: none;
+                padding: 1rem 1.5rem;
+                border-radius: 50px;
+                cursor: pointer;
+                box-shadow: var(--card-shadow);
+                transition: var(--transition);
+                font-weight: 500;
+                z-index: 999;
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+                border: 1px solid var(--glass-border);
+            `;
+            
+            printBtn.addEventListener('click', () => window.print());
+            printBtn.addEventListener('mouseenter', () => {
+                printBtn.style.transform = 'translateY(-3px) scale(1.05)';
+                printBtn.style.boxShadow = '0 15px 35px rgba(0, 0, 0, 0.2)';
+            });
+            printBtn.addEventListener('mouseleave', () => {
+                printBtn.style.transform = 'translateY(0) scale(1)';
+                printBtn.style.boxShadow = 'var(--card-shadow)';
+            });
+            
+            document.body.appendChild(printBtn);
+        }
+
+        // Add print button on load
+        window.addEventListener('load', addPrintButton);
+
+        // Handle image loading errors
+        document.querySelectorAll('img').forEach(img => {
+            img.addEventListener('error', function() {
+                this.style.display = 'none';
+                const placeholder = document.createElement('div');
+                placeholder.className = 'image-placeholder';
+                placeholder.style.cssText = `
+                    width: 100%;
+                    height: 200px;
+                    background: rgba(136, 146, 176, 0.1);
+                    border: 2px dashed rgba(100, 255, 218, 0.3);
+                    border-radius: 10px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    color: var(--text-dark);
+                    font-size: 1rem;
+                    font-weight: 500;
+                `;
+                placeholder.textContent = 'Photo: Dr. B. Gayathri';
+                this.parentNode.appendChild(placeholder);
+            });
+        });
+    </script>
+</body>
+</html>
